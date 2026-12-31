@@ -29,3 +29,5 @@ app.get("/healthz", (_req, res) => sendSuccess(res, { status: "ok", service: "ap
 app.use("/api/v1", apiRoutes);
 app.use(notFound);
 app.use(errorHandler);
+
+export default app;
